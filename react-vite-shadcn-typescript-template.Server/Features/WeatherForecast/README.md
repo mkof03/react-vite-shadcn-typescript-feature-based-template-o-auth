@@ -14,8 +14,8 @@ The weather forecast is the example backend feature in this template. It generat
 
 `GET /weatherforecast` returns five forecasts for the next five days, with random Celsius temperatures from -20 through 54 and a sample weather summary. The Fahrenheit value is derived from Celsius.
 
-The endpoint uses the template's existing HTTP configuration. Forecasts are generated per request, with no external weather provider, database connection, or persistence.
+The default authorization policy requires a signed-in user. Forecasts are generated per request, with no external weather provider, database connection, or persistence.
 
 ## Verification
 
-Run `dotnet build` from the server project. Start the server and use the existing server `.http` file or Swagger UI to call the endpoint and verify that it returns five records with the documented fields.
+Run `dotnet build` from the server project. The server `.http` file demonstrates the anonymous 401 response. After [signing in](../../../docs/oauth.md), open `/weatherforecast` on the same origin and verify that it returns five records.

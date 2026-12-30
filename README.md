@@ -2,6 +2,10 @@
 
 A starter template for building TypeScript frontends and ASP.NET Core APIs using a feature-based architecture.
 
+## Sign in and run locally
+
+Start with the [OAuth and OpenID Connect setup guide](docs/oauth.md). The template uses .NET 10 LTS, React and a confidential web client. ASP.NET Core handles the provider exchange and protects API endpoints by default. Development shows setup instructions until you configure a provider. Other environments require complete settings to start.
+
 ## Project structure
 
 | Location | Purpose |
@@ -24,6 +28,7 @@ Copy the appropriate `_TEMPLATE` directory when creating a feature, rename it, a
 Use the existing examples for reference:
 
 - [Dashboard frontend](react-vite-shadcn-typescript-template.client/src/features/dashboard/README.md)
+- [Authentication frontend](react-vite-shadcn-typescript-template.client/src/features/auth/README.md)
 - [Weather Forecast backend](react-vite-shadcn-typescript-template.Server/Features/WeatherForecast/README.md)
 
 ## Development guides

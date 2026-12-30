@@ -17,4 +17,4 @@ The dashboard uses sample data and local UI state. It has no backend API integra
 
 ## Verification
 
-Run `npm run build` and `npm run lint` from the client project. Run `npm run dev` and open the dashboard to exercise the chart, table, and sidebar.
+Run `npm run build` and `npm run lint` from the client project. Follow the [sign-in setup](../../../../docs/oauth.md) to open the dashboard and exercise the chart, table, and sidebar.
